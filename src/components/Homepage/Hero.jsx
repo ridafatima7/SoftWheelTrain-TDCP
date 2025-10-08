@@ -121,7 +121,7 @@ const Hero = () => {
             {/* Content */}
             <div className='container'>
                 <div className="mt-[9rem] mx-auto px-4 relative z-10 text-white">
-                    <div className="grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
+                    <div className="grid grid-cols-1 md:grid-cols-1 gap-10 items-center">
                         <div className="text-center md:text-left">
                             <h1 className="hero_heading mb-4">
                                 {firstPart || "Patriata Awaits"}<br className="hidden md:block" /> {secondPart || "Explore Nature from New Heights"}

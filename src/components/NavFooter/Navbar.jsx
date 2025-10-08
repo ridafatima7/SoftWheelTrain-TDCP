@@ -40,7 +40,7 @@ const Header = () => {
         {/* Left: Logo */}
         <div className="flex items-center">
           <Link to="/">
-            <img src={navbarDetails?.logo || Logo} alt="Logo" className="w-[12rem]" />
+            <img src={navbarDetails?.logo || Logo} alt="Logo" className="w-[4rem]" />
           </Link>
         </div>
 

@@ -17,7 +17,7 @@ export const getSectionsWithImages = (sections = [], images = []) => {
 
 //---------- get Content-----------
 export const getContent = async () => {
-  const url =`${BASE_URL}/content/1`
+  const url =`${BASE_URL}/content/12`
   try {
     const response = await axios.get(url);
     return response.data;

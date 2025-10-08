@@ -29,7 +29,7 @@ const Footer = () => {
 
         {/* Column 1: Logo + Description + Social */}
         <div>
-          <img src={footerDetails?.logo || Logo} alt="Logo" className="w-[15rem] mb-4" />
+          <img src={footerDetails?.logo} alt="Logo" className="w-[4rem] mb-4" />
           <p className="mb-4 smallText w-full md:w-[20rem]">
             {footerDetails?.leftSection?.text || "Explore the beauty of Pakistan with us. Experience comfort, adventure, and memories for a lifetime."}
           </p>
